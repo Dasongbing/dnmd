@@ -1,0 +1,30 @@
+[
+	{
+		"name": " ",
+		"leaderName": " ",
+		"adjective": [" "],
+		"preferredVictoryType": "Scientific",
+		"personality": "Darius I",
+
+        "outerColor": [0,0,0],
+        "innerColor": [0,0,0],
+		"uniqueName": "  ",
+		"uniques": [ "[+99] Movement <for [All] units> <after turn number [5]> <hidden from users>"],
+		"cities": [" "],
+        "spyNames": [" "]
+    },
+	{
+		"name": "   ",
+		"leaderName": "    ",
+		"adjective": ["   "],
+		"preferredVictoryType": "Scientific",
+		"personality": "Darius I",
+
+        "outerColor": [0,0,0],
+        "innerColor": [0,0,0],
+		"uniqueName": "      ",
+		"uniques": [ "[+99] Movement <for [All] units> <after turn number [5]> <hidden from users>"],
+		"cities": ["        "],
+        "spyNames": ["    "]
+    },
+]
